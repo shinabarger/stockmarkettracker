@@ -836,6 +836,10 @@
     "name": "Air Global PLC - Ordinary shares"
   },
   {
+    "symbol": "AIL",
+    "name": "GraniteShares 2x Long Anthropic Daily ETF"
+  },
+  {
     "symbol": "AIMD",
     "name": "Ainos, Inc. - Common Stock"
   },
@@ -1432,6 +1436,10 @@
     "name": "Rich Sparkle Holdings Limited - Ordinary Shares"
   },
   {
+    "symbol": "ANS",
+    "name": "GraniteShares 2x Short Anthropic Daily ETF"
+  },
+  {
     "symbol": "ANT",
     "name": "Anthropic, PBC - Class A Common Stock"
   },
@@ -1440,8 +1448,32 @@
     "name": "Antalpha Platform Holding Company - Class A Ordinary Shares"
   },
   {
+    "symbol": "ANTC",
+    "name": "Defiance 2X ANT Long Daily ETF"
+  },
+  {
+    "symbol": "ANTD",
+    "name": "Direxion Daily Anthropic Bear 2X ETF"
+  },
+  {
+    "symbol": "ANTO",
+    "name": "Direxion Daily Anthropic Bull 2X ETF"
+  },
+  {
+    "symbol": "ANTQ",
+    "name": "Defiance 2X ANT Short Daily ETF"
+  },
+  {
+    "symbol": "ANTU",
+    "name": "ProShares Ultra Anthropic"
+  },
+  {
     "symbol": "ANTX",
     "name": "AN2 Therapeutics, Inc. - Common Stock"
+  },
+  {
+    "symbol": "ANTY",
+    "name": "ProShares UltraShort Anthropic"
   },
   {
     "symbol": "ANV",
@@ -2204,6 +2236,10 @@
     "name": "Avery Dennison"
   },
   {
+    "symbol": "AVZO",
+    "name": "Avenzo Therapeutics, Inc. - Common Stock"
+  },
+  {
     "symbol": "AWK",
     "name": "American Water Works"
   },
@@ -2676,6 +2712,10 @@
     "name": "Bank First Corporation - Common Stock"
   },
   {
+    "symbol": "BFLR",
+    "name": "BlueFlare, Inc. - Common Stock"
+  },
+  {
     "symbol": "BFLX",
     "name": "iShares Flexible Equity Active ETF"
   },
@@ -2922,18 +2962,6 @@
   {
     "symbol": "BKCH",
     "name": "Global X Blockchain ETF"
-  },
-  {
-    "symbol": "BKHA",
-    "name": "Black Hawk Acquisition Corporation - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "BKHAR",
-    "name": "Black Hawk Acquisition Corporation - Rights"
-  },
-  {
-    "symbol": "BKHAU",
-    "name": "Black Hawk Acquisition Corporation - Units"
   },
   {
     "symbol": "BKMI",
@@ -4804,6 +4832,10 @@
     "name": "Clorox"
   },
   {
+    "symbol": "CLYD",
+    "name": "Clywedog Therapeutics Holdings, Inc. - Common Stock"
+  },
+  {
     "symbol": "CLYM",
     "name": "Climb Bio, Inc. - Common Stock"
   },
@@ -6532,10 +6564,6 @@
     "name": "Global X E-commerce ETF"
   },
   {
-    "symbol": "EBMT",
-    "name": "Eagle Bancorp Montana, Inc. - Common Stock"
-  },
-  {
     "symbol": "EBON",
     "name": "Ebang International Holdings Inc. - Class A Ordinary Shares"
   },
@@ -6896,6 +6924,10 @@
     "name": "iShares Enhanced Large Cap Core Active ETF"
   },
   {
+    "symbol": "ENHV",
+    "name": "iShares Enhanced Large Cap Value Active ETF"
+  },
+  {
     "symbol": "ENLT",
     "name": "Enlight Renewable Energy Ltd. - Ordinary Shares"
   },
@@ -7222,6 +7254,14 @@
   {
     "symbol": "EVRG",
     "name": "Evergy"
+  },
+  {
+    "symbol": "EVRL",
+    "name": "Everli Global Holdings - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "EVRLW",
+    "name": "Everli Global Holdings - Warrant"
   },
   {
     "symbol": "EVSD",
@@ -8072,10 +8112,6 @@
     "name": "Fidelity Systematic Municipal Bond Index ETF"
   },
   {
-    "symbol": "FNGR",
-    "name": "FingerMotion, Inc. - common stock"
-  },
-  {
     "symbol": "FNK",
     "name": "First Trust Mid Cap Value AlphaDEX Fund"
   },
@@ -8829,7 +8865,7 @@
   },
   {
     "symbol": "GFAI",
-    "name": "Guardforce AI Co., Limited - Ordinary Shares"
+    "name": "Guardforce AI Co., Limited - Class A Ordinary Shares"
   },
   {
     "symbol": "GFLW",
@@ -9273,7 +9309,7 @@
   },
   {
     "symbol": "GRDX",
-    "name": "GridAI Technologies Corp.  - Common Stock"
+    "name": "GridAI Power Corp. - Common Stock"
   },
   {
     "symbol": "GRFS",
@@ -9728,10 +9764,6 @@
     "name": "Healthcare Services Group, Inc. - Common Stock"
   },
   {
-    "symbol": "HCTI",
-    "name": "Healthcare Triangle, Inc. - Common Stock"
-  },
-  {
     "symbol": "HCWB",
     "name": "HCW Biologics Inc. - Common Stock"
   },
@@ -10134,6 +10166,10 @@
   {
     "symbol": "HTO",
     "name": "H2O America  - Common Stock"
+  },
+  {
+    "symbol": "HTOEU",
+    "name": "H2O America  - Equity Units"
   },
   {
     "symbol": "HTOO",
@@ -11062,18 +11098,6 @@
   {
     "symbol": "IPDN",
     "name": "Professional Diversity Network, Inc. - Common Stock"
-  },
-  {
-    "symbol": "IPFX",
-    "name": "Inflection Point Acquisition Corp. VI - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "IPFXU",
-    "name": "Inflection Point Acquisition Corp. VI - Units"
-  },
-  {
-    "symbol": "IPFXW",
-    "name": "Inflection Point Acquisition Corp. VI - Warrant"
   },
   {
     "symbol": "IPGP",
@@ -12946,18 +12970,6 @@
   {
     "symbol": "MAAY",
     "name": "GraniteShares YieldBOOST MARA ETF"
-  },
-  {
-    "symbol": "MACI",
-    "name": "Melar Acquisition Corp. I - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "MACIU",
-    "name": "Melar Acquisition Corp. I - Unit"
-  },
-  {
-    "symbol": "MACIW",
-    "name": "Melar Acquisition Corp. I - Warrant"
   },
   {
     "symbol": "MAGH",
@@ -15272,6 +15284,10 @@
     "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares"
   },
   {
+    "symbol": "OBMT",
+    "name": "Opportunity Bancorp, Inc. - Common Stock"
+  },
+  {
     "symbol": "OBT",
     "name": "Orange County Bancorp, Inc. - Common Stock"
   },
@@ -16034,10 +16050,6 @@
   {
     "symbol": "PARK",
     "name": "Park Dental Partners, Inc. - Common Stock"
-  },
-  {
-    "symbol": "PASG",
-    "name": "Passage Bio, Inc. - Common Stock"
   },
   {
     "symbol": "PASW",
@@ -17776,10 +17788,6 @@
     "name": "Red Cat Holdings, Inc. - Common Stock"
   },
   {
-    "symbol": "RCAX",
-    "name": "Defiance Daily Target 2x Long RCAT ETF"
-  },
-  {
     "symbol": "RCBC",
     "name": "River City Bank - Common stock"
   },
@@ -18164,10 +18172,6 @@
     "name": "Defiance Daily Target 2X Long RKLB ETF"
   },
   {
-    "symbol": "RKNG",
-    "name": "Defiance Retail Kings ETF"
-  },
-  {
     "symbol": "RKTO",
     "name": "Rocket One Inc. - Common Stock"
   },
@@ -18182,10 +18186,6 @@
   {
     "symbol": "RLMD",
     "name": "Relmada Therapeutics, Inc. - Common Stock"
-  },
-  {
-    "symbol": "RLYB",
-    "name": "Rallybio Corporation - Common Stock"
   },
   {
     "symbol": "RMBI",
@@ -18238,6 +18238,10 @@
   {
     "symbol": "RMTI",
     "name": "Rockwell Medical, Inc. - Common Stock"
+  },
+  {
+    "symbol": "RMTX",
+    "name": "Remix Therapeutics, Inc. - Common Stock"
   },
   {
     "symbol": "RNA",
@@ -18614,10 +18618,6 @@
   {
     "symbol": "SAFT",
     "name": "Safety Insurance Group, Inc. - Common Stock"
-  },
-  {
-    "symbol": "SAFX",
-    "name": "XCF Global, Inc. - Class A Common Stock"
   },
   {
     "symbol": "SAGT",
@@ -19049,7 +19049,7 @@
   },
   {
     "symbol": "SGLY",
-    "name": "Singularity Future Technology Ltd. - Common Stock"
+    "name": "Compower Ltd. - Common Stock"
   },
   {
     "symbol": "SGML",
@@ -22152,6 +22152,10 @@
     "name": "Vertex, Inc. - Class A Common Stock"
   },
   {
+    "symbol": "VESI",
+    "name": "Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares"
+  },
+  {
     "symbol": "VFF",
     "name": "Village Farms International, Inc. - Common Shares"
   },
@@ -22598,10 +22602,6 @@
   {
     "symbol": "VUZI",
     "name": "Vuzix Corporation  - Common Stock"
-  },
-  {
-    "symbol": "VVOS",
-    "name": "Vivos Therapeutics, Inc. - Common Stock"
   },
   {
     "symbol": "VWAV",
