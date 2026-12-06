@@ -672,6 +672,10 @@
     "name": "EA Astoria Beacon Dynamic Core US Fixed Income ETF"
   },
   {
+    "symbol": "AGII",
+    "name": "REX AI Growth & Income ETF"
+  },
+  {
     "symbol": "AGIO",
     "name": "Agios Pharmaceuticals, Inc. - Common Stock"
   },
@@ -742,6 +746,10 @@
   {
     "symbol": "AGRZ",
     "name": "Agroz Inc. - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "AGXI",
+    "name": "Ace Green Holdings, Inc. - Common stock"
   },
   {
     "symbol": "AGYS",
@@ -1994,10 +2002,6 @@
   {
     "symbol": "ATLC",
     "name": "Atlanticus Holdings Corporation - Common Stock"
-  },
-  {
-    "symbol": "ATLCL",
-    "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026"
   },
   {
     "symbol": "ATLCP",
@@ -3824,10 +3828,6 @@
     "name": "BuzzFeed, Inc. - Class A Common Stock"
   },
   {
-    "symbol": "BZFDW",
-    "name": "BuzzFeed, Inc. - Warrant"
-  },
-  {
     "symbol": "BZUN",
     "name": "Baozun Inc. - American Depositary Shares"
   },
@@ -4164,10 +4164,6 @@
     "name": "Cheche Group Inc. - Warrant"
   },
   {
-    "symbol": "CCHH",
-    "name": "CCH Holdings Ltd - Class A Ordinary Shares"
-  },
-  {
     "symbol": "CCHP",
     "name": "Global X China Semiconductor ETF"
   },
@@ -4274,10 +4270,6 @@
   {
     "symbol": "CDRO",
     "name": "Codere Online Luxembourg, S.A. - Ordinary Shares"
-  },
-  {
-    "symbol": "CDROW",
-    "name": "Codere Online Luxembourg, S.A. - Warrants"
   },
   {
     "symbol": "CDT",
@@ -4454,6 +4446,10 @@
   {
     "symbol": "CGEN",
     "name": "Compugen Ltd. - Ordinary Shares"
+  },
+  {
+    "symbol": "CGII",
+    "name": "REX Crypto Growth & Income ETF"
   },
   {
     "symbol": "CGNT",
@@ -4698,10 +4694,6 @@
   {
     "symbol": "CING",
     "name": "Cingulate Inc. - Common Stock"
-  },
-  {
-    "symbol": "CINGW",
-    "name": "Cingulate Inc. - Warrants"
   },
   {
     "symbol": "CIRC",
@@ -5176,10 +5168,6 @@
     "name": "Canterbury Park Holding Corporation - Common Stock"
   },
   {
-    "symbol": "CPHY",
-    "name": "F/m Compoundr High Yield Bond ETF"
-  },
-  {
     "symbol": "CPIX",
     "name": "Cumberland Pharmaceuticals Inc. - Common Stock"
   },
@@ -5346,10 +5334,6 @@
   {
     "symbol": "CRMN",
     "name": "Skyline Builders Group Holding Limited - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "CRMT",
-    "name": "America's Car-Mart, Inc. - Common Stock"
   },
   {
     "symbol": "CRNC",
@@ -6328,10 +6312,6 @@
     "name": "Design Therapeutics, Inc. - Common Stock"
   },
   {
-    "symbol": "DSGR",
-    "name": "Distribution Solutions Group, Inc. - Common Stock"
-  },
-  {
     "symbol": "DSGX",
     "name": "The Descartes Systems Group Inc. - Common Stock"
   },
@@ -6725,7 +6705,7 @@
   },
   {
     "symbol": "EHGO",
-    "name": "Eshallgo Inc. - Class A Ordinary Shares"
+    "name": "Eshallgo International Inc - Class A Ordinary Shares"
   },
   {
     "symbol": "EHLD",
@@ -6802,6 +6782,14 @@
   {
     "symbol": "ELPW",
     "name": "Elong Power Holding Limited - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "ELRY",
+    "name": "Elroy Air, Inc. - Common Stock"
+  },
+  {
+    "symbol": "ELRYW",
+    "name": "Elroy Air, Inc. - Warrant"
   },
   {
     "symbol": "ELTK",
@@ -7257,7 +7245,7 @@
   },
   {
     "symbol": "EVRL",
-    "name": "Everli Global Holdings - Class A Ordinary Shares"
+    "name": "Everli Global Holdings - Class A Common Stock"
   },
   {
     "symbol": "EVRLW",
@@ -7496,6 +7484,10 @@
     "name": "FibroBiologics, Inc. - Common Stock"
   },
   {
+    "symbol": "FBLLU",
+    "name": "Football Manager SPAC Inc. - Units"
+  },
+  {
     "symbol": "FBNC",
     "name": "First Bancorp - Common Stock"
   },
@@ -7678,6 +7670,10 @@
   {
     "symbol": "FDUS",
     "name": "Fidus Investment Corporation - Closed End Fund"
+  },
+  {
+    "symbol": "FDVS",
+    "name": "Foodverse Holding Limited - Class A Ordinary Shares"
   },
   {
     "symbol": "FDX",
@@ -7890,6 +7886,10 @@
   {
     "symbol": "FIGXW",
     "name": "FIGX Capital Acquisition Corp. - one-half of one redeemable warrant."
+  },
+  {
+    "symbol": "FII",
+    "name": "REX FANG & Innovation Growth & Income ETF"
   },
   {
     "symbol": "FIMU",
@@ -9288,10 +9288,6 @@
     "name": "Grab Holdings Limited - Class A Ordinary Shares"
   },
   {
-    "symbol": "GRABW",
-    "name": "Grab Holdings Limited - Warrant"
-  },
-  {
     "symbol": "GRAG",
     "name": "Leverage Shares 2X Long GRAB Daily ETF"
   },
@@ -9834,10 +9830,6 @@
   {
     "symbol": "HFFG",
     "name": "HF Foods Group Inc. - Common Stock"
-  },
-  {
-    "symbol": "HFSP",
-    "name": "TradersAI Large Cap Equity & Cash ETF"
   },
   {
     "symbol": "HFWA",
@@ -11158,18 +11150,6 @@
   {
     "symbol": "IPX",
     "name": "IperionX Limited - American Depositary Share"
-  },
-  {
-    "symbol": "IPXG",
-    "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "IPXGU",
-    "name": "Inection Point Acquisition Corp. VII  - Unit"
-  },
-  {
-    "symbol": "IPXGW",
-    "name": "Inection Point Acquisition Corp. VII  - Warrant"
   },
   {
     "symbol": "IQ",
@@ -14452,6 +14432,10 @@
     "name": "Nasdaq, Inc."
   },
   {
+    "symbol": "NDII",
+    "name": "REX Nasdaq-100 Growth & Income ETF"
+  },
+  {
     "symbol": "NDLS",
     "name": "Noodles & Company - Class A Common Stock"
   },
@@ -14698,6 +14682,10 @@
   {
     "symbol": "NKTX",
     "name": "Nkarta, Inc. - Common Stock"
+  },
+  {
+    "symbol": "NLST",
+    "name": "Netlist, Inc. - Common Stock"
   },
   {
     "symbol": "NMAD",
@@ -15641,7 +15629,7 @@
   },
   {
     "symbol": "OPHI",
-    "name": "CollPlant Biotechnologies Ltd. - Ordinary Shares"
+    "name": "OptiPhi Computing Ltd. - Ordinary Shares"
   },
   {
     "symbol": "OPI",
@@ -15661,7 +15649,7 @@
   },
   {
     "symbol": "OPRA",
-    "name": "Opera Limited - American Depositary Shares"
+    "name": "Opera Limited - Ordinary Shares"
   },
   {
     "symbol": "OPRT",
@@ -15900,10 +15888,6 @@
     "name": "Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029"
   },
   {
-    "symbol": "OXLCZ",
-    "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027"
-  },
-  {
     "symbol": "OXSQ",
     "name": "Oxford Square Capital Corp. - Closed End Fund"
   },
@@ -16122,10 +16106,6 @@
   {
     "symbol": "PBHC",
     "name": "Pathfinder Bancorp, Inc. - Common Stock"
-  },
-  {
-    "symbol": "PBK",
-    "name": "PowerBank Corporation - Common Stock"
   },
   {
     "symbol": "PBLS",
@@ -16380,6 +16360,10 @@
     "name": "Pathfinder Disciplined US Equity ETF"
   },
   {
+    "symbol": "PFDM",
+    "name": "Pathfinder Disciplined Midcap Equity ETF"
+  },
+  {
     "symbol": "PFE",
     "name": "Pfizer"
   },
@@ -16522,10 +16506,6 @@
   {
     "symbol": "PIII",
     "name": "P3 Health Partners Inc. - Class A Common Stock"
-  },
-  {
-    "symbol": "PIIIW",
-    "name": "P3 Health Partners Inc. - Warrant"
   },
   {
     "symbol": "PIO",
@@ -16824,6 +16804,10 @@
     "name": "Pool Corporation - Common Stock"
   },
   {
+    "symbol": "POWB",
+    "name": "PowerBank Corporation - Common Stock"
+  },
+  {
     "symbol": "POWI",
     "name": "Power Integrations, Inc. - Common Stock"
   },
@@ -17090,10 +17074,6 @@
   {
     "symbol": "PSMT",
     "name": "PriceSmart, Inc. - Common Stock"
-  },
-  {
-    "symbol": "PSNL",
-    "name": "Personalis, Inc. - Common Stock"
   },
   {
     "symbol": "PSNY",
@@ -17698,6 +17678,10 @@
   {
     "symbol": "RACD",
     "name": "Research Alliance Corporation IV - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "RACV",
+    "name": "Research Alliance Corporation V - Ordinary Shares"
   },
   {
     "symbol": "RADD",
@@ -19332,10 +19316,6 @@
     "name": "Solid Power, Inc. - Warrant"
   },
   {
-    "symbol": "SLE",
-    "name": "Super League Enterprise, Inc. - Common Stock"
-  },
-  {
     "symbol": "SLGB",
     "name": "Smart Logistics Global Limited - Class A Ordinary Shares"
   },
@@ -20122,6 +20102,10 @@
   {
     "symbol": "SUNS",
     "name": "Sunrise Realty Trust, Inc. - Common Stock"
+  },
+  {
+    "symbol": "SUPA",
+    "name": "Superplanet, Inc. - Common Stock"
   },
   {
     "symbol": "SUPN",
@@ -23338,6 +23322,10 @@
   {
     "symbol": "XPON",
     "name": "Expion Energy, Inc. - Common Stock"
+  },
+  {
+    "symbol": "XPU",
+    "name": "KICK CPU Index ETF"
   },
   {
     "symbol": "XQQI",
