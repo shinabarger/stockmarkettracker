@@ -104,6 +104,10 @@
     "name": "Aardvark Therapeutics, Inc. - Common Stock"
   },
   {
+    "symbol": "AASE",
+    "name": "Agassi Sports Entertainment Corp. - Common stock"
+  },
+  {
     "symbol": "AAUB",
     "name": "Alpha Architect US Equity 4 ETF"
   },
@@ -2272,10 +2276,6 @@
     "name": "Aya Gold & Silver Inc. - Common Shares"
   },
   {
-    "symbol": "AYTU",
-    "name": "Aytu BioPharma, Inc.  - Common Stock"
-  },
-  {
     "symbol": "AZ",
     "name": "A2Z Cust2Mate Solutions Corp. - Common Shares"
   },
@@ -2654,6 +2654,10 @@
   {
     "symbol": "BELFB",
     "name": "Bel Fuse Inc. - Class B Common Stock"
+  },
+  {
+    "symbol": "BELW",
+    "name": "Airo Bellwether ETF"
   },
   {
     "symbol": "BEN",
@@ -3444,10 +3448,6 @@
     "name": "Invesco BulletShares 2036 Corporate Bond ETF"
   },
   {
-    "symbol": "BSCQ",
-    "name": "Invesco BulletShares 2026 Corporate Bond ETF"
-  },
-  {
     "symbol": "BSCR",
     "name": "Invesco BulletShares 2027 Corporate Bond ETF"
   },
@@ -3504,10 +3504,6 @@
     "name": "Big Sky Industrial Inc. - Common Stock"
   },
   {
-    "symbol": "BSJQ",
-    "name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF"
-  },
-  {
     "symbol": "BSJR",
     "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF"
   },
@@ -3544,8 +3540,8 @@
     "name": "Invesco BulletShares 2036 Municipal Bond ETF"
   },
   {
-    "symbol": "BSMQ",
-    "name": "Invesco BulletShares 2026 Municipal Bond ETF"
+    "symbol": "BSML",
+    "name": "BNY Mellon Small Cap ETF"
   },
   {
     "symbol": "BSMR",
@@ -6252,10 +6248,6 @@
     "name": "DarkHorse Technologies Inc. - Common Shares"
   },
   {
-    "symbol": "DRMA",
-    "name": "Dermata Therapeutics, Inc. - Common Stock"
-  },
-  {
     "symbol": "DRNZ",
     "name": "REX Drone ETF"
   },
@@ -7492,8 +7484,16 @@
     "name": "FibroBiologics, Inc. - Common Stock"
   },
   {
+    "symbol": "FBLL",
+    "name": "Football Manager SPAC Inc. - Class A ordinary shares"
+  },
+  {
     "symbol": "FBLLU",
     "name": "Football Manager SPAC Inc. - Units"
+  },
+  {
+    "symbol": "FBLLW",
+    "name": "Football Manager SPAC Inc. - Warrants"
   },
   {
     "symbol": "FBNC",
@@ -7778,6 +7778,10 @@
   {
     "symbol": "FFIV",
     "name": "F5, Inc."
+  },
+  {
+    "symbol": "FFM",
+    "name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares"
   },
   {
     "symbol": "FFR",
@@ -8486,10 +8490,6 @@
   {
     "symbol": "FUFUW",
     "name": "BitFuFu Inc. - Warrant"
-  },
-  {
-    "symbol": "FULC",
-    "name": "Fulcrum Therapeutics, Inc. - Common Stock"
   },
   {
     "symbol": "FULT",
@@ -10468,10 +10468,6 @@
     "name": "ImmunityBio, Inc. - Common Stock"
   },
   {
-    "symbol": "IBTG",
-    "name": "iShares iBonds Dec 2026 Term Treasury ETF"
-  },
-  {
     "symbol": "IBTH",
     "name": "iShares iBonds Dec 2027 Term Treasury ETF"
   },
@@ -11192,10 +11188,6 @@
     "name": "Opus Genetics, Inc. - Common Stock"
   },
   {
-    "symbol": "IRDM",
-    "name": "Iridium Communications Inc - Common Stock"
-  },
-  {
     "symbol": "IREG",
     "name": "Leverage Shares 2X Long IREN Daily ETF"
   },
@@ -11493,7 +11485,7 @@
   },
   {
     "symbol": "JEM",
-    "name": "707 Cayman Holdings Limited - Ordinary Shares"
+    "name": "707 Cayman Holdings Limited - Class A Ordinary Shares"
   },
   {
     "symbol": "JEMA",
@@ -11646,6 +11638,10 @@
   {
     "symbol": "JUNS",
     "name": "Jupiter Neurosciences, Inc. - Common Stock"
+  },
+  {
+    "symbol": "JUSE",
+    "name": "JPMorgan U.S. Analyst ETF"
   },
   {
     "symbol": "JVA",
@@ -11960,18 +11956,6 @@
     "name": "Kroger"
   },
   {
-    "symbol": "KRAQ",
-    "name": "KRAKacquisition Corp - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "KRAQU",
-    "name": "KRAKacquisition Corp - Unit"
-  },
-  {
-    "symbol": "KRAQW",
-    "name": "KRAKacquisition Corp - Warrants"
-  },
-  {
     "symbol": "KRKR",
     "name": "36Kr Holdings Inc. - American Depositary Shares"
   },
@@ -12138,6 +12122,10 @@
   {
     "symbol": "LARK",
     "name": "Landmark Bancorp Inc. - Common Stock"
+  },
+  {
+    "symbol": "LARSU",
+    "name": "Laris Growth Acquisition Corp. - Units"
   },
   {
     "symbol": "LASE",
@@ -12486,6 +12474,10 @@
   {
     "symbol": "LIQT",
     "name": "LiqTech International, Inc. - Common Stock"
+  },
+  {
+    "symbol": "LIS",
+    "name": "LIS Technologies Inc. - Common Stock"
   },
   {
     "symbol": "LITE",
@@ -14890,6 +14882,18 @@
   {
     "symbol": "NTAP",
     "name": "NetApp"
+  },
+  {
+    "symbol": "NTAQ",
+    "name": "KRAKacquisition Corp - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "NTAQU",
+    "name": "KRAKacquisition Corp - Unit"
+  },
+  {
+    "symbol": "NTAQW",
+    "name": "KRAKacquisition Corp - Warrants"
   },
   {
     "symbol": "NTCL",
@@ -18452,10 +18456,6 @@
     "name": "Revolution Medicines, Inc. - Common Stock"
   },
   {
-    "symbol": "RVMDW",
-    "name": "Revolution Medicines, Inc. - Warrant"
-  },
-  {
     "symbol": "RVNL",
     "name": "GraniteShares 2x Long RIVN Daily ETF"
   },
@@ -18474,6 +18474,10 @@
   {
     "symbol": "RVTY",
     "name": "Revvity"
+  },
+  {
+    "symbol": "RW",
+    "name": "Rainwater Equity ETF"
   },
   {
     "symbol": "RWAY",
@@ -19326,6 +19330,10 @@
   {
     "symbol": "SLSN",
     "name": "Solesence, Inc. - Common stock"
+  },
+  {
+    "symbol": "SLTE",
+    "name": "Slate Medicines, Inc. - Common Stock"
   },
   {
     "symbol": "SLVO",
@@ -21056,10 +21064,6 @@
     "name": "Thomson Reuters Corp - Common Shares"
   },
   {
-    "symbol": "TRIB",
-    "name": "Trinity Biotech plc - American Depositary Shares"
-  },
-  {
     "symbol": "TRIP",
     "name": "TripAdvisor, Inc. - Common Stock"
   },
@@ -22752,10 +22756,6 @@
     "name": "WhiteHorse Finance, Inc. - Closed End Fund"
   },
   {
-    "symbol": "WHFCL",
-    "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028"
-  },
-  {
     "symbol": "WHLR",
     "name": "Wheeler Real Estate Investment Trust, Inc. - Common Stock"
   },
@@ -22870,6 +22870,10 @@
   {
     "symbol": "WNEB",
     "name": "Western New England Bancorp, Inc. - Common Stock"
+  },
+  {
+    "symbol": "WNTN",
+    "name": "Winton Managed Futures ETF"
   },
   {
     "symbol": "WNW",
