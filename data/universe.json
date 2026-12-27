@@ -108,6 +108,10 @@
     "name": "Agassi Sports Entertainment Corp. - Common stock"
   },
   {
+    "symbol": "AATD",
+    "name": "Serapha Bio, Inc. - Common Stock"
+  },
+  {
     "symbol": "AAUB",
     "name": "Alpha Architect US Equity 4 ETF"
   },
@@ -482,10 +486,6 @@
   {
     "symbol": "ADSE",
     "name": "ADS-TEC ENERGY PLC - Ordinary Shares"
-  },
-  {
-    "symbol": "ADSEW",
-    "name": "ADS-TEC ENERGY PLC - Warrant"
   },
   {
     "symbol": "ADSK",
@@ -1368,6 +1368,10 @@
     "name": "Arista Networks"
   },
   {
+    "symbol": "ANGG",
+    "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF"
+  },
+  {
     "symbol": "ANGH",
     "name": "Anghami Inc. - Ordinary Shares"
   },
@@ -1390,6 +1394,10 @@
   {
     "symbol": "ANGU",
     "name": "SEI Ang Research Enhanced U.S. Large Cap ETF"
+  },
+  {
+    "symbol": "ANGV",
+    "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF"
   },
   {
     "symbol": "ANIK",
@@ -1718,10 +1726,6 @@
   {
     "symbol": "ARDX",
     "name": "Ardelyx, Inc. - Common Stock"
-  },
-  {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities"
   },
   {
     "symbol": "AREC",
@@ -2480,18 +2484,6 @@
     "name": "BCB Bancorp, Inc. (NJ) - Common Stock"
   },
   {
-    "symbol": "BCCQ",
-    "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares"
-  },
-  {
-    "symbol": "BCCQU",
-    "name": "Bleichroeder Acquisition Corp. III - Units"
-  },
-  {
-    "symbol": "BCCQW",
-    "name": "Bleichroeder Acquisition Corp. III - Warrant"
-  },
-  {
     "symbol": "BCDA",
     "name": "BioCardia, Inc. - Common Stock"
   },
@@ -3200,10 +3192,6 @@
     "name": "BOK Financial Corporation - Common Stock"
   },
   {
-    "symbol": "BOLD",
-    "name": "Boundless Bio, Inc. - Common Stock"
-  },
-  {
     "symbol": "BOLT",
     "name": "Bolt Biotherapeutics, Inc. - Common Stock"
   },
@@ -3282,10 +3270,6 @@
   {
     "symbol": "BR",
     "name": "Broadridge Financial Solutions"
-  },
-  {
-    "symbol": "BRAG",
-    "name": "Bragg Gaming Group Inc. - Common Shares"
   },
   {
     "symbol": "BRAI",
@@ -5288,10 +5272,6 @@
     "name": "CRH plc"
   },
   {
-    "symbol": "CRIS",
-    "name": "Curis, Inc. - Common Stock"
-  },
-  {
     "symbol": "CRL",
     "name": "Charles River Laboratories"
   },
@@ -5442,10 +5422,6 @@
   {
     "symbol": "CSQ",
     "name": "Calamos Strategic Total Return Fund - Closed End Fund"
-  },
-  {
-    "symbol": "CSTE",
-    "name": "Caesarstone Ltd. - Ordinary Shares"
   },
   {
     "symbol": "CSTL",
@@ -6676,6 +6652,10 @@
     "name": "NestYield Visionary ETF"
   },
   {
+    "symbol": "EGGZ",
+    "name": "NestYield Active Treasury Income ETF"
+  },
+  {
     "symbol": "EGHA",
     "name": "EGH Acquisition Corp. - Class A ordinary shares"
   },
@@ -6890,6 +6870,10 @@
   {
     "symbol": "ENGS",
     "name": "Energys Group Limited - Ordinary Shares"
+  },
+  {
+    "symbol": "ENGY",
+    "name": "Expion Energy, Inc. - Common Stock"
   },
   {
     "symbol": "ENHE",
@@ -9020,10 +9004,6 @@
     "name": "Globus Maritime Limited - Common Stock"
   },
   {
-    "symbol": "GLCR",
-    "name": "GlacierShares Nasdaq Iceland ETF"
-  },
-  {
     "symbol": "GLDB",
     "name": "IDX Alternative FIAT ETF"
   },
@@ -11144,6 +11124,18 @@
     "name": "IperionX Limited - American Depositary Share"
   },
   {
+    "symbol": "IPXX",
+    "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares"
+  },
+  {
+    "symbol": "IPXXU",
+    "name": "Inflection Point Mach X Bleichroeder Corp - Units"
+  },
+  {
+    "symbol": "IPXXW",
+    "name": "Inflection Point Mach X Bleichroeder Corp - Warrant"
+  },
+  {
     "symbol": "IQ",
     "name": "iQIYI, Inc. - American Depositary Shares"
   },
@@ -12152,10 +12144,6 @@
     "name": "Laureate Education, Inc. - Common Stock"
   },
   {
-    "symbol": "LAWR",
-    "name": "Robot Consulting Co., Ltd. - ADS"
-  },
-  {
     "symbol": "LBGJ",
     "name": "Li Bang International Corporation Inc. - Class A Ordinary Shares"
   },
@@ -12564,6 +12552,10 @@
     "name": "Direxion Daily LMT Bull 2X ETF"
   },
   {
+    "symbol": "LNG",
+    "name": "Cheniere Energy"
+  },
+  {
     "symbol": "LNKS",
     "name": "Linkers Industries Limited - Class A Ordinary Shares"
   },
@@ -12710,10 +12702,6 @@
   {
     "symbol": "LRCX",
     "name": "Lam Research"
-  },
-  {
-    "symbol": "LRE",
-    "name": "Lead Real Estate Co., Ltd - American Depositary Shares"
   },
   {
     "symbol": "LRGE",
@@ -13500,10 +13488,6 @@
     "name": "MarketWise, Inc. - Class A Common Stock"
   },
   {
-    "symbol": "MKTX",
-    "name": "MarketAxess Holdings, Inc. - Common Stock"
-  },
-  {
     "symbol": "MKZR",
     "name": "MacKenzie Realty Capital, Inc. - Common Stock"
   },
@@ -13698,10 +13682,6 @@
   {
     "symbol": "MORN",
     "name": "Morningstar, Inc. - Common Stock"
-  },
-  {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)"
   },
   {
     "symbol": "MOVE",
@@ -14617,11 +14597,11 @@
   },
   {
     "symbol": "NIVF",
-    "name": "NewGenIvf Group Limited - Class A Ordinary Shares"
+    "name": "NewGen Global Limited - Class A Ordinary Shares"
   },
   {
     "symbol": "NIVFW",
-    "name": "NewGenIvf Group Limited - Warrants"
+    "name": "NewGen Global Limited - Warrants"
   },
   {
     "symbol": "NIXT",
@@ -15222,6 +15202,10 @@
   {
     "symbol": "OACCW",
     "name": "Oaktree Acquisition Corp. III Life Sciences - Warrant"
+  },
+  {
+    "symbol": "OAKH",
+    "name": "Oak Hill Bio Inc. - Common Stock"
   },
   {
     "symbol": "OBA",
@@ -16445,7 +16429,7 @@
   },
   {
     "symbol": "PHOE",
-    "name": "Phoenix Asia Holdings Limited - Ordinary Shares"
+    "name": "Phoenix Asia Holdings Limited - Class A Ordinary Shares"
   },
   {
     "symbol": "PHOS",
@@ -17376,6 +17360,14 @@
     "name": "QNB Corp. - Common Stock"
   },
   {
+    "symbol": "QNDB",
+    "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF"
+  },
+  {
+    "symbol": "QNDP",
+    "name": "State Street Nasdaq Equity Premium Yield ETF"
+  },
+  {
     "symbol": "QNDX",
     "name": "State Street SPDR Portfolio Nasdaq 100 ETF"
   },
@@ -17642,10 +17634,6 @@
   {
     "symbol": "RAA",
     "name": "SMI 3Fourteen REAL Asset Allocation ETF"
-  },
-  {
-    "symbol": "RACC",
-    "name": "Research Alliance Corporation III - Class A Ordinary Shares"
   },
   {
     "symbol": "RACD",
@@ -18297,7 +18285,7 @@
   },
   {
     "symbol": "ROIV",
-    "name": "Roivant Sciences Ltd. - Common Shares"
+    "name": "Roivant Sciences"
   },
   {
     "symbol": "ROK",
@@ -18916,10 +18904,6 @@
     "name": "Septerna, Inc. - Common Stock"
   },
   {
-    "symbol": "SEPQ",
-    "name": "STF Tactical Growth & Income ETF"
-  },
-  {
     "symbol": "SERA",
     "name": "Sera Prognostics, Inc. - Class A Common Stock"
   },
@@ -19141,7 +19125,7 @@
   },
   {
     "symbol": "SILO",
-    "name": "Silo Pharma, Inc. - Common Stock"
+    "name": "Silo Innovations, Inc. - Common Stock"
   },
   {
     "symbol": "SIMA",
@@ -21340,10 +21324,6 @@
     "name": "Take-Two Interactive"
   },
   {
-    "symbol": "TUG",
-    "name": "STF Tactical Growth ETF"
-  },
-  {
     "symbol": "TULP",
     "name": "Bloomia Holdings, Inc. - Common Stock"
   },
@@ -23270,10 +23250,6 @@
   {
     "symbol": "XPEL",
     "name": "XPEL, Inc. - Common Stock"
-  },
-  {
-    "symbol": "XPON",
-    "name": "Expion Energy, Inc. - Common Stock"
   },
   {
     "symbol": "XPU",
